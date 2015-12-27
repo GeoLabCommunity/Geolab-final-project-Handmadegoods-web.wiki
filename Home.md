@@ -1,1 +1,1 @@
-Welcome to the Geolab-final-project-Handmadegoods-web wiki!
+საიტი იქნება ხელნაკეთი პროდუქტების შესახებ.
